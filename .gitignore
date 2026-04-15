@@ -1,0 +1,27 @@
+# Delphi / RAD Studio user files
+*.dproj.local
+*.identcache
+*.stat
+*.tvsconfig
+
+# Delphi compiler outputs
+*.dcu
+*.exe
+*.map
+*.rsm
+*.tds
+
+# Delphi backup/history
+__history/
+__recovery/
+*.~*
+
+# Platform build directories
+Win32/
+Win64/
+Android/
+iOSDevice64/
+iOSSimulator/
+OSX32/
+OSX64/
+Linux64/
